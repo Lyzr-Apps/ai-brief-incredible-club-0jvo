@@ -1,0 +1,63 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Raw AI News/Topic Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "briefing_agent",
+        "type": "Agent",
+        "label": "Briefing Intelligence Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a1c8f464718f82ff22f394",
+        "provider": "perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Structured Briefing Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "briefing_agent"
+      },
+      {
+        "source": "briefing_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "69a1c8f464718f82ff22f394",
+      "name": "Briefing Intelligence Agent",
+      "description": "Researches latest AI developments and generates structured daily briefing entries with headline, summary, global impact, India-specific relevance, target audience, and actionable recommendation — all formatted for the Outpaced briefing card schema",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "response_schema": {
+        "headline": "string",
+        "summary": "string",
+        "category": "string",
+        "impact_level": "string",
+        "global_impact": "string",
+        "india_relevance": "string",
+        "who_should_care": ["string"],
+        "action_item": "string",
+        "source_url": "string",
+        "generated_at": "string"
+      }
+    }
+  ]
+}

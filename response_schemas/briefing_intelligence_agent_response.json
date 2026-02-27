@@ -1,0 +1,36 @@
+{
+  "agent_name": "Briefing Intelligence Agent",
+  "agent_id": "69a1c8f464718f82ff22f394",
+  "description": "Researches latest AI developments and generates structured daily briefing entries with headline, summary, global impact, India-specific relevance, target audience, and actionable recommendation \u2014 all formatted for the Outpaced briefing card schema",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "headline": "string",
+    "summary": "string",
+    "category": "string",
+    "impact_level": "string",
+    "global_impact": "string",
+    "india_relevance": "string",
+    "who_should_care": [
+      "string"
+    ],
+    "action_item": "string",
+    "source_url": "string",
+    "generated_at": "string"
+  },
+  "example_response": {
+    "headline": "Concise impactful headline max 12 words",
+    "summary": "2-3 sentence summary of the development",
+    "category": "Briefing category",
+    "impact_level": "Impact level for Indian builders",
+    "global_impact": "Worldwide significance and implications",
+    "india_relevance": "Why this matters specifically for India",
+    "who_should_care": [
+      "sample string"
+    ],
+    "action_item": "One clear actionable recommendation",
+    "source_url": "Most authoritative source URL",
+    "generated_at": "ISO timestamp of generation"
+  }
+}

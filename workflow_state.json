@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "briefing_intelligence_agent": {
+      "agent_id": "69a1c8f464718f82ff22f394",
+      "name": "Briefing Intelligence Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  }
+}
